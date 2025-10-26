@@ -1,0 +1,835 @@
+/* 1. Playfair Display for Main Titles and Headings */
+.section-title,
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700; /* Bold weight for emphasis */
+}
+
+
+/* sub-headings and Utility Titles */
+.subtitle-matrix,
+.cube-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* 3. Body Text (Optional, for completeness) */
+p,
+.cube-text {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400; /* Regular weight */
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  width: 50px;
+  height: 50px;
+  background: #134396;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 25px;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff !important;
+}
+
+.swiper-slide img {
+  transition: transform 0.3s;
+}
+
+.swiper-slide img:hover {
+  transform: scale(1.05);
+}
+
+.swiper-slide h6 {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #0d6efd;
+}
+
+.swiper-pagination-bullet-active {
+  background: #0d6efd;
+}
+
+/* Header */
+.header-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.header-top .contact-info {
+  color: #fff;
+  font-weight: 500;
+  text-align: right;
+  font-size: 20px;
+}
+
+.header-top .contact-info span {
+  margin-left: 20px;
+}
+
+.header-top .contact-info i {
+  margin-right: 6px;
+  color: #fffefe;
+}
+
+.header-top .contact-info a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Banner */
+.banner {
+
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url(../images/noc4b.png) center/cover no-repeat;
+  color: #fff;
+  padding: 220px 20px 250px;
+  text-align: center;
+  position: relative;
+}
+
+.banner h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.banner p {
+  font-size: 1.2rem;
+  font-weight: 400;
+  text-align: left;
+}
+
+.btn-demo {
+  background-color: #105495;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 35px;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.btn-demo:hover {
+  background-color: #ff8533;
+  transform: scale(1.05);
+}
+
+/* Section Titles */
+.section-title {
+  margin-bottom: 50px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.icon-box i {
+  width: 100px;
+  height: 100px;
+  background: #1b2ea5;
+  border-radius: 50%;
+  line-height: 100px;
+  color: #fff !important;
+}
+
+.icon-box:hover i {
+  background: #0d154282;
+}
+
+/* Icon Boxes */
+.icon-box {
+  padding: 30px;
+  border-radius: 12px;
+  transition: 0.4s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  height: -webkit-fill-available;
+  background: #eef6ff;
+}
+
+.icon-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.icon-box i {
+  font-size: 2.5rem;
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.icon-box h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Industries */
+.industries .icon-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.industries .icon-box img:hover {
+  transform: scale(1.05);
+}
+
+.industries h5 {
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+/* Success Stories */
+.success-stories img {
+  width: 100%;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.success-stories img:hover {
+  transform: scale(1.05);
+}
+
+/* CTA Section */
+.cta {
+  /* background: linear-gradient(135deg, #0d6efd, #003366); */
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cta h4 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.cta p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.cta form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cta .form-control {
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+.cta .btn-primary {
+  background-color: #ff6600;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cta .btn-primary:hover {
+  background-color: #ff8533;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  font-size: 0.95rem;
+  background-color: #111;
+  color: #fff;
+  padding: 50px 20px 20px;
+}
+
+footer h5 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #ff6600;
+}
+
+footer .btn-outline-light {
+  border-radius: 30px;
+  font-weight: 500;
+  padding: 6px 20px;
+}
+
+footer .btn-outline-light:hover {
+  background-color: #fff;
+  color: #000 !important;
+}
+
+footer p {
+  margin-bottom: 8px;
+}
+
+footer .border-top {
+  opacity: 0.3;
+}
+
+/* Sticky CTA Buttons */
+.sticky-cta {
+  position: fixed;
+  bottom: 120px;
+  right: 20px;
+  background-color: #134396;
+  color: #fff;
+  padding: 14px 25px;
+  font-weight: 600;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  font-family: "Montserrat", sans-serif;
+  width: 70px;
+  height: 70px;
+}
+
+.sticky-cta:hover {
+  background-color: #ff8533;
+  transform: scale(1.05);
+}
+
+/* Phone CTA slightly below Email CTA */
+.phone-cta {
+  bottom: 35px;
+}
+
+/* Icon inside button */
+.sticky-cta i {
+  font-size: 25px;
+}
+
+.industries .icon-box h5 {
+  color: #fff;
+}
+
+.industries .icon-box {
+  background: #1e293b;
+}
+
+.marquee-wrap {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #134396;
+  padding: 10px 0;
+}
+
+.marquee-text {
+  display: flex;
+  gap: 40px;
+  /* spacing between boxes */
+  animation: marquee 20s linear infinite;
+}
+
+.brand-single-box {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  min-width: 200px;
+  /* adjust size */
+  gap: 20px;
+}
+
+.brand-single-box p {
+  margin-bottom: 0;
+  color: #fff;
+  font-weight: 600;
+}
+
+.brand-single-box img {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 0;
+  filter: contrast(0.1);
+}
+
+:root {
+  --dark-bg: #0f172a; /* Deep Navy/Slate for background */
+  --card-bg: #1e293b; /* Slightly lighter card background */
+  --neon-blue: #38bdf8; /* Bright Sky Blue/Cyan for highlight */
+  --light-text: #e2e8f0; /* Off-white text */
+  --muted-text: #94a3b8; /* Muted gray-blue for descriptions */
+}
+
+.blue-theme-section {
+  /* Main Background: Deep, command-center blue */
+  background-color: var(--dark-bg);
+  color: var(--light-text);
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.blue-theme-section .section-title {
+  color: var(--neon-blue); /* Neon Blue for the main title */
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px rgba(56, 189, 248, 0.5); /* Subtle glow effect */
+}
+
+.blue-theme-section .subtitle {
+  display: block;
+  color: var(--muted-text);
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin-top: 5px;
+}
+
+/* Feature Card Styling - The Dashboard Panel Look */
+.feature-card {
+  background: var(--card-bg);
+  padding: 30px 20px;
+  border-radius: 8px;
+  /* Inner Border/Glow on the edge */
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Stronger shadow for depth */
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px); /* Lift effect */
+  /* Stronger neon glow on hover */
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+  border-color: var(--neon-blue); /* Solid blue border on hover */
+}
+
+/* Icon Wrapper Styling - The Cyber-Tech Ring */
+.feature-icon-wrapper {
+  background: rgba(56, 189, 248, 0.1); /* Light blue translucent background */
+  color: var(--neon-blue); /* Icon color */
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+  /* Dual-layered ring effect */
+  border: 3px solid var(--neon-blue);
+  box-shadow: 0 0 15px var(--neon-blue); /* Strong neon glow */
+}
+
+.feature-icon-wrapper i {
+  font-size: 2.5rem !important; /* Icon size increased for impact */
+}
+
+.feature-title {
+  color: var(--light-text);
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+}
+
+.feature-text {
+  color: var(--muted-text);
+  margin-bottom: 20px;
+}
+
+/* Key Highlight Keyword */
+.keyword {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-top: auto;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--dark-bg); /* Dark text on bright background */
+  background-color: var(--neon-blue); /* Neon Blue highlight */
+  border-radius: 20px; /* Pill shape */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 5px var(--neon-blue); /* Subtle glow on the keyword */
+}
+/* ----------------process section---------- */
+/* Custom Styles for Futuristic Data Center Section */
+/* Custom Styles for Data Matrix Section (Glassmorphism Blue Theme) */
+
+/* Theme Variables */
+:root {
+  --bg-deep: #050d18; /* Very Deep Navy/Near Black */
+  --accent-blue: #00bfff; /* Deep Sky Blue for highlights */
+  --text-light: #f0f8ff; /* Off-White text */
+  --text-glass: #c5e0ff; /* Light blue for glass text */
+}
+
+.connectivity-matrix-section {
+  background-color: var(--bg-deep);
+  color: var(--text-light);
+  padding-top: 100px;
+  padding-bottom: 100px;
+  /* Optional: Add a subtle texture or noise effect here for high-tech feel */
+  /* background-image: url('data-texture.png'); */
+}
+
+.connectivity-matrix-section .section-title {
+  color: var(--accent-blue);
+  font-weight: 800;
+  margin-bottom: 5px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(0, 191, 255, 0.6); /* Stronger neon glow */
+}
+
+.connectivity-matrix-section .subtitle-matrix {
+  display: block;
+  color: var(--text-light);
+  font-size: 1.4rem;
+  font-weight: 300;
+  margin-top: 10px;
+  margin-bottom: 60px;
+}
+
+/* The Data Cube (Glassmorphism Card) */
+.data-cube {
+  /* Glassmorphism Effect */
+  background: rgba(4, 30, 66, 0.4); /* Semi-transparent blue background */
+  backdrop-filter: blur(8px); /* The core of glassmorphism */
+  -webkit-backdrop-filter: blur(8px);
+
+  padding: 30px 20px;
+  border-radius: 15px;
+  /* Thin, bright border */
+  border: 1px solid rgba(0, 191, 255, 0.3);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  height: 100%;
+  position: relative;
+  /* Optional: Slight rotation to give 3D cube look */
+  transform: perspective(1000px) rotateY(0deg);
+}
+
+.data-cube:hover {
+  transform: perspective(1000px) rotateY(3deg) scale(1.03); /* 3D tilt and slight scale */
+  /* More pronounced glow on hover */
+  box-shadow: 0 8px 40px rgba(0, 191, 255, 0.4), 0 0 15px rgba(0, 191, 255, 0.8);
+}
+
+/* Icon Background (The glowing ring) */
+.cube-icon-bg {
+  color: var(--accent-blue);
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Radial Gradient for inner glow */
+  background: radial-gradient(
+    circle,
+    rgba(0, 191, 255, 0.3) 0%,
+    rgba(0, 191, 255, 0) 70%
+  );
+  border: 3px solid var(--accent-blue);
+  box-shadow: 0 0 20px var(--accent-blue); /* Strongest glow */
+}
+
+.cube-icon-bg i {
+  font-size: 2.5rem !important;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.cube-title {
+  color: var(--text-light);
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-size: 1.6rem; /* Bigger title for impact */
+  letter-spacing: 0.5px;
+}
+
+.cube-text {
+  color: var(--text-glass); /* Slightly lighter text for glass effect */
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.white-theme-override {
+  /* 1. Main Background: White */
+  --bg-deep: #ffffff; /* Background set to White */
+
+  /* 2. Text Colors: Change dark text for visibility */
+  --text-light: #1a1a1a; /* Main text color set to Dark Gray/Black */
+  --text-glass: #555555; /* Description text set to Muted Gray */
+
+  /* 3. Accent Color: Keep Neon Blue for highlights, but use a slightly different shade if needed */
+  --accent-blue: #007bff; /* Deep Blue/Primary Bootstrap Blue for a professional look */
+
+  /* Remove any global background texture if present */
+  background-color: var(--bg-deep);
+}
+
+/* 4. Overriding the Glassmorphism Cube for a Light Background */
+.white-theme-override .data-cube {
+  /* Glassmorphism Effect for light themes: Lighter background, subtle shadow */
+  background: rgba(255, 255, 255, 0.9); /* Opaque White Glass */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  /* Shadow remains dark for visibility on white background */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.1); /* Subtle dark border */
+}
+
+/* 5. Title Color Override (Must be dark on white background) */
+.white-theme-override .section-title {
+  color: var(--text-light) !important; /* Title color changed to black */
+  text-shadow: none; /* Remove neon glow for clean look */
+}
+
+.white-theme-override .subtitle-matrix {
+  color: var(--accent-blue) !important; /* Subtitle remains blue accent */
+}
+
+/* 6. Icon Background/Glow Adjustment for Light Theme */
+.white-theme-override .cube-icon-bg {
+  /* Lighter/Softer glow on white background */
+  background: radial-gradient(
+    circle,
+    rgba(0, 123, 255, 0.1) 0%,
+    transparent 70%
+  );
+  border: 3px solid var(--accent-blue);
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5); /* Soft blue glow */
+  color: var(--accent-blue);
+}
+
+.white-theme-override .cube-icon-bg i {
+  /* Remove white glow from icon for clean look on white bg */
+  text-shadow: none;
+}
+/* -------------------------1 oct for project slider------------------------- */
+
+/* --- CUSTOM SWIPER STYLING FOR NEON THEME (IMAGES) --- */
+
+/* 1. Swiper Slide Card Styling (Dark Background, Neon Frame) */
+.customer-swiper .success-card {
+  /* Set dark background and rounded corners */
+  background-color: #1a222f;
+  border-radius: 12px;
+  margin: 20px 0;
+
+  /* Neon Border and Shadow for the overall card */
+  border: 1px solid rgba(0, 191, 255, 0.2);
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+  overflow: hidden; /* Ensures image corners match card corners */
+
+  transition: box-shadow 0.3s ease;
+}
+
+.customer-swiper .success-card:hover {
+  box-shadow: 0 0 25px var(--accent-neon); /* Brighter glow on hover */
+}
+
+/* 2. Project Image Styling (The main visual element) */
+.customer-swiper .project-img {
+  /* Ensures the image fills its container while maintaining aspect ratio */
+  width: 100%;
+  height: 300px; /* Set a consistent height for visual uniformity */
+  object-fit: cover;
+  border-radius: 8px;
+
+  /* OPTIMIZED NEON IMAGE FRAME EFFECT */
+  border: 2px solid var(--accent-neon);
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.5); /* Soft inner glow on the image */
+  transition: box-shadow 0.3s ease;
+}
+
+.customer-swiper .success-card:hover .project-img {
+  box-shadow: 0 0 15px var(--accent-neon), 0 0 5px #ffffff; /* Enhanced glow on hover */
+}
+
+/* 3. Text Styling (Uses Montserrat and Neon Accent) */
+.customer-swiper .client-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent-neon); /* Neon blue title */
+  margin-bottom: 0.5rem;
+}
+
+.customer-swiper .client-description {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  color: var(--text-muted); /* Muted text from theme variables */
+}
+
+/* 4. Swiper Navigation Buttons (Arrows) */
+/* Styling the built-in arrows to match the neon theme */
+.customer-swiper .swiper-button-next,
+.customer-swiper .swiper-button-prev {
+  color: var(--accent-neon); /* Set arrow color to Neon Blue */
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.customer-swiper .swiper-button-next:hover,
+.customer-swiper .swiper-button-prev:hover {
+  transform: scale(1.2); /* Arrows pop out slightly on hover */
+  opacity: 1;
+}
+/* ---light theme override for swiper */
+/* ---White IN SWIPPER THEME OVERRIDE --- */
+
+/* --- WHITE THEME OVERRIDE CSS --- */
+
+.white-theme-override {
+  /* 1. Main Background: White */
+  --bg-dark: #f2f0ef; /* Background is White */
+
+  /* 2. KEY FIX: Text Colors must be Dark */
+  --text-light: #212529; /* Headings and Main Text: Dark Gray/Black */
+  --text-muted: #6c757d; /* Description Text: Muted Gray */
+
+  --accent-neon: #f2f2f2; /* Accent remains Blue */
+
+  /* Apply the new background color to the section container */
+  background-color: var(--bg-dark) !important;
+}
+
+
+/* 3. Ensure Text Elements Inherit Dark Color */
+
+.white-theme-override .cube-title {
+  color: var(--text-light) !important;
+}
+
+.white-theme-override .cube-text {
+  color: var(--text-muted) !important;
+}
+
+.white-theme-override .section-title {
+  color: var(--text-light) !important;
+}
+
+/* ------------------we serve section css---------------- */
+/* --- CUSTOM STYLING FOR INDUSTRIES WE SERVE --- */
+
+/* 1. Image Styling (The main visual element) */
+.industry-img {
+  /* Set a fixed size for the image (circle will be 100px) */
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+
+  /* Create the Circle Shape */
+  border-radius: 50%;
+
+  /* White Theme Override: Dark Shadow and Neon Border */
+  border: 3px solid var(--accent-neon);
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5); /* Soft Blue Glow */
+
+  /* Subtle Grayscale Effect for Clean Look */
+  filter: grayscale(80%);
+  transition: filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 2. Hover Effect: Colorize and enhance glow on image hover */
+.industry-card:hover .industry-img {
+  filter: grayscale(0%); /* Full Color on Hover */
+  box-shadow: 0 0 15px var(--accent-neon), 0 0 5px rgba(0, 123, 255, 0.8); /* Enhanced Glow */
+}
+
+/* 3. Title Positioning (Ensures it inherits the cube-title style) */
+.industry-title {
+  /* Inherits Montserrat font and dark color from .cube-title */
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-size: 1.2rem;
+}
+/* ------------------we serve section css---------------- */
+/* crousel for our customer */
+
+/* -------------------------------------- */
+.project-slider-section {
+  padding: 60px 0;
+  background-color: #f8f9fa;
+}
+
+.project-slider-wrapper {
+  position: relative;
+  align-items: center;
+}
+
+.custom-prev, .custom-next {
+  font-size: 2rem;
+  border: 2px solid #333;
+  background-color: transparent;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-prev:hover, .custom-next:hover {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.owl-carousel .item {
+  padding: 20px;
+}
+
+.owl-carousel .item img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.owl-carousel .owl-nav {
+  display: none;
+}

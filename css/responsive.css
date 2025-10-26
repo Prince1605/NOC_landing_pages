@@ -1,0 +1,64 @@
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 991px) {
+  .header-top .contact-info {
+    display: none;
+  }
+
+  .header-top {
+    justify-content: center;
+  }
+
+  .banner h1 {
+    font-size: 20px;
+  }
+
+  .banner {
+    padding: 235px 20px 235px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .industries .col-md-3.col-sm-6 {
+    width: 50%;
+  }
+
+  .industries .icon-box img {
+    object-position: left;
+    height: 100px;
+  }
+
+  .industries h5 {
+    font-size: 16px;
+  }
+
+  .icon-box {
+    height: inherit;
+  }
+
+  .industries .icon-box {
+    background: #1e293b;
+    padding: 10px;
+  }
+
+  section {
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 991px) {
+  .feature-card,
+  .data-cube {
+    margin-bottom: 30px;
+  }
+}

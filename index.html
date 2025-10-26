@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOC - Network Operation Center</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts (Poppins) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+    />
+
+    <link
+      rel="icon"
+      href="https://www.compton.in/data-center-design/assets/img/favicon.jpg"
+      type="image/x-icon"
+    />
+    <!-- Font Family -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Owl Carousel CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+
+
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet"> -->
+
+    <!-- Custom CSS -->
+     <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="css/responsive.css">
+  </head>
+
+  <body>
+    <!-- Header -->
+    <div class="header-top">
+      <div class="logo">
+        <a href="#"
+          ><img
+            src="https://www.compton.in/data-center-design/assets/img/logo.png"
+            alt="Compton Logo"
+        /></a>
+      </div>
+      <div class="contact-info">
+        <a href="mailto:query@compton.in"
+          ><span><i class="fas fa-envelope"></i> query@compton.in</span></a
+        >
+        <a href="tel:+91-9811021810"
+          ><span><i class="fas fa-phone-alt"></i> +91-9811021810</span></a
+        >
+      </div>
+    </div>
+
+    <!-- Banner -->
+    <section class="banner" data-aos="fade-up">
+      <h1 class="text-anime-style-3">
+        Monitoring Today, <br />
+        Securing Tomorrow
+      </h1>
+
+      <p class="mt-5">
+        <strong>
+
+          24/7 monitoring, realtime response and proactive <br />
+          management to keep your business always connected.
+        </strong>
+      </p>
+
+      <div style="text-align: left">
+        <a
+          href="#"
+          class="btn btn-demo"
+          data-bs-toggle="modal"
+          data-bs-target="#demoModal"
+          >Book a Demo</a
+        >
+      </div>
+    </section>
+
+    <div class="hero6-bottom-slider">
+      <section class="hero10-benar">
+        <div class="container-fluid p-0">
+          <div class="row">
+            <div class="col-12">
+              <div class="marquee-wrap">
+                <div class="marquee-text">
+                  <div class="brand-single-box">
+                    <img
+                      src="https://compton.in/data-center-design/assets/img/icon-1.svg"
+                      alt=""
+                    />
+                    <p>24x7 Infrastructure Availability</p>
+                  </div>
+                  <div class="brand-single-box">
+                    <img
+                      src="https://compton.in/data-center-design/assets/img/icon-1.svg"
+                      alt=""
+                    />
+                    <p>High-Speed Applications</p>
+                  </div>
+                  <div class="brand-single-box">
+                    <img
+                      src="https://compton.in/data-center-design/assets/img/icon-1.svg"
+                      alt=""
+                    />
+                    <p>Intelligent Networks</p>
+                  </div>
+                  <div class="brand-single-box">
+                    <img
+                      src="https://compton.in/data-center-design/assets/img/icon-1.svg"
+                      alt=""
+                    />
+                    <p>Power &amp; Cooling Optimization</p>
+                  </div>
+                  <div class="brand-single-box">
+                    <img
+                      src="https://compton.in/data-center-design/assets/img/icon-1.svg"
+                      alt=""
+                    />
+                    <p>Secure &amp; Scalable Infrastructures</p>
+                  </div>
+                  <div class="brand-single-box">
+                    <img
+                      src="https://compton.in/data-center-design/assets/img/icon-1.svg"
+                      alt=""
+                    />
+                    <p>High Return on Investment</p>
+                  </div>
+                  <!-- Duplicate items for seamless scroll -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Smart Network Command Center -->
+ <!-- new edited 29 sept -->
+    <section class="container py-5 network-command-center-section">
+      <h2 class="section-title text-center" data-aos="fade-down">
+        Smart Network Command Center <br />
+        <span class="subtitle">Because downtime is not an option.</span>
+      </h2>
+      <div class="row g-4 text-center justify-content-center">
+        <div class="col-lg-3 col-md-6" data-aos="zoom-in">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-eye fa-2x"></i>
+            </div>
+            <h5 class="feature-title">Always on Monitoring</h5>
+            <p class="feature-text">24x7x365 days eyes on your network.</p>
+            <div class="keyword">REAL-TIME</div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-bell fa-2x"></i>
+            </div>
+            <h5 class="feature-title">Proactive Alerts</h5>
+            <p class="feature-text">Fix issues before they become outages.</p>
+            <div class="keyword">PREDICTIVE</div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-layer-group fa-2x"></i>
+            </div>
+            <h5 class="feature-title">Scalable Solution</h5>
+            <p class="feature-text">From SMBs to large operations.</p>
+            <div class="keyword">FLEXIBLE</div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-network-wired fa-2x"></i>
+            </div>
+            <h5 class="feature-title">End to End Visibility</h5>
+            <p class="feature-text">
+              Performance, Security & uptime all in one place.
+            </p>
+            <div class="keyword">COMPREHENSIVE</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<!-- ----------edited 30th  sept with crousel --> 
+ 
+
+    <!-- Power Business Connectivity -->
+    <section class="py-5 connectivity-matrix-section">
+      <div class="container">
+        <h2 class="section-title text-center" data-aos="fade-up">
+          Power Business Connectivity <br />
+          <span class="subtitle-matrix"
+            >The 4 Pillars of Network Reliability.</span
+          >
+        </h2>
+
+
+        <div class="row g-4 text-center justify-content-center">
+          <div class="col-lg-3 col-md-6" data-aos="flip-up" data-aos-delay="0">
+            <div class="data-cube">
+              <div class="cube-icon-bg">
+                <i class="fas fa-chart-line fa-3x"></i>
+              </div>
+              <h5 class="cube-title">Real-Time Monitor</h5>
+              <p class="cube-text">
+                Intelligent tools to track your network health and performance
+                in real-time.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-6"
+            data-aos="flip-up"
+            data-aos-delay="150"
+          >
+            <div class="data-cube">
+              <div class="cube-icon-bg">
+                <i class="fas fa-magnifying-glass-chart fa-3x"></i>
+              </div>
+              <h5 class="cube-title">Smart Analyze</h5>
+              <p class="cube-text">
+                AI-powered analytics detects hidden anomalies before they become
+                critical issues.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-6"
+            data-aos="flip-up"
+            data-aos-delay="300"
+          >
+            <div class="data-cube">
+              <div class="cube-icon-bg">
+                <i class="fas fa-headset fa-3x"></i>
+              </div>
+              <h5 class="cube-title">Rapid Respond</h5>
+              <p class="cube-text">
+                Certified NOC Engineers resolve incidents with swift, expert
+                intervention.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-3 col-md-6"
+            data-aos="flip-up"
+            data-aos-delay="450"
+          >
+            <div class="data-cube">
+              <div class="cube-icon-bg">
+                <i class="fas fa-rocket fa-3x"></i>
+              </div>
+              <h5 class="cube-title">Continuous Optimise</h5>
+              <p class="cube-text">
+                Proactive fine-tuning for maximum network speed and future-ready
+                scalability.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- -----------------------new industries we serve section 1 oct------------------- -->
+ <!-- let's keep this code for reference -->
+
+    <!-- Industries We Serve  old -->
+    <section class="container py-5">
+      <h3 class="section-title" data-aos="fade-down">Industries We Serve</h3>
+      <div class="row g-4 industries">
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1658976338379-303414fec8a9?q=80&w=3432&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="IT & Telecom"
+            />
+            <h5>IT & Telecom</h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1637262448017-0fbbec87a898?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Banking & Finance"
+            />
+            <h5>Banking & Finance</h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?q=80&w=3072&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Healthcare"
+            />
+            <h5>Healthcare</h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in" data-aos-delay="300">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1647427060118-4911c9821b82?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Manufacturing"
+            />
+            <h5>Manufacturing</h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in" data-aos-delay="400">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Retail & E-Commerce"
+            />
+            <h5>Retail & E-Commerce</h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in" data-aos-delay="500">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Education"
+            />
+            <h5>Education</h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in" data-aos-delay="600">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1462539405390-d0bdb635c7d1?q=80&w=3620&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Hospitality"
+            />
+            <h5>Hospitality</h5>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6" data-aos="zoom-in" data-aos-delay="600">
+          <div class="icon-box">
+            <img
+              src="https://images.unsplash.com/photo-1462539405390-d0bdb635c7d1?q=80&w=3620&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Hospitality"
+            />
+            <h5>Hospitality</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customers section -->
+    <section class="customers">
+      <div class="container-fluid">
+        <h2 class="center">
+          Our Customers
+        </h2>
+        <div id="customer-slider" class="owl-carousel owl-theme carousel">
+          <div class="item">
+            <img src="./images/Panacea-Biotech.svg" alt="Panacea-Biotech">
+          </div>
+          <div class="item">
+            <img src="./images/Bajaj-logo.jpg" alt="Bajaj">
+          </div>
+          <div class="item">
+            <img src="./images/divya-jyoti.png" alt="DJJS">
+          </div>
+          <div class="item">
+            <img src="./images/Flakt-Industries.png" alt="Flakt">
+          </div>
+          <div class="item">
+            <img src="./images/Mitsui-Kinzoku-India.png" alt="Mitsui">
+          </div>
+          <div class="item">
+            <img src="./images/nestle-logo.png" alt="Nestle">
+          </div>
+          <div class="item">
+            <img src="./images/schueco-logo.svg" alt="Schueco">
+          </div>
+          <div class="item">
+            <img src="./images/uni-logo.png" alt="Jamia">
+          </div>
+          <div class="item">
+            <img src="./images/roop-polymer-logo.png" alt="Roop Polymer">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------services section end------------------  -->
+<!-- ---------------new edited 1 oct with description of project------------------ -->
+<section class="py-5 connectivity-matrix-section white-theme-override">
+    <div class="container">
+        <h2 class="section-title text-center mb-5" data-aos="fade-down">
+            Customer Success Stories <br>
+            <span class="subtitle-matrix">Our commitment is their growth.</span>
+        </h2>
+
+        <div class="swiper mySwiper customer-swiper" data-aos="fade-up" data-aos-once="false">
+            <div class="swiper-wrapper">
+                
+                <div class="swiper-slide success-card text-center">
+                    <div class="slide-content p-3 p-md-4">
+                        <img
+                            src="https://www.compton.in/assets/img/flagship-project/Panacea-Biotec-Data-Center-Project.png" 
+                            alt="Bajaj CCTV Surveillance Project"
+                            class="project-img mb-3"
+                        />
+                        <h6 class="client-title">Bajaj CCTV Surveillance Project</h6>
+                        <p class="client-description mb-0">A robust, scalable security solution ensuring zero blind spots.</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide success-card text-center">
+                    <div class="slide-content p-3 p-md-4">
+                        <img
+                            src="https://www.compton.in/assets/img/flagship-project/Panacea-Biotec-Data-Center-Project.png"
+                            alt="Crowne Plaza Data Center Project"
+                            class="project-img mb-3"
+                        />
+                        <h6 class="client-title">Crowne Plaza – Data Center Project</h6>
+                        <p class="client-description mb-0">Seamless data continuity for high-end hospitality operations.</p>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide success-card text-center">
+                    <div class="slide-content p-3 p-md-4">
+                        <img
+                            src="https://www.compton.in/assets/img/flagship-project/Panacea-Biotec-Data-Center-Project.png"
+                            alt="Sona Comstar Data Center Project"
+                            class="project-img mb-3"
+                        />
+                        <h6 class="client-title">Sona Comstar – Data Center Project</h6>
+                        <p class="client-description mb-0">High-performance network infrastructure.</p>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide success-card text-center">
+                    <div class="slide-content p-3 p-md-4">
+                        <img
+                            src="https://www.compton.in/assets/img/flagship-project/Panacea-Biotec-Data-Center-Project.png"
+                            alt="Panacea Biotec Data Center Project"
+                            class="project-img mb-3"
+                        />
+                        <h6 class="client-title">Panacea Biotec – Data Center Project</h6>
+                        <p class="client-description mb-0">Reliable, compliant networking crucial for pharmaceutical research.</p>
+                    </div>
+                </div>
+                
+                
+                <div class="swiper-slide success-card text-center">
+                    <div class="slide-content p-3 p-md-4">
+                        <img
+                            src="https://www.compton.in/assets/img/flagship-project/Panacea-Biotec-Data-Center-Project.png"
+                            alt="Panacea Biotec Data Center Project"
+                            class="project-img mb-3"
+                        />
+                        <h6 class="client-title">Panacea Biotec – Data Center Project</h6>
+                        <p class="client-description mb-0">Reliable, compliant networking crucial for pharmaceutical research.</p>
+                    </div>
+                </div>
+                
+              </div>
+
+            
+            
+        <!-- Navigation buttons -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+
+    </div>
+</section> 
+<section class="project-slider-section">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Our Projects</h2>
+
+    <div class="project-slider-wrapper d-flex align-items-center">
+      <!-- Prev Button -->
+      <button class="custom-prev btn btn-outline-dark me-3">‹</button>
+
+      <!-- Owl Carousel -->
+      <div id="owl-demo" class="owl-carousel owl-theme flex-grow-1">
+        <div class="item text-center">
+          <img src="./images/fullimage1.jpg" alt="The Last of us" class="img-fluid" />
+          <h5 class="mt-3 fw-bold">The Last of Us</h5>
+          <p class="px-3">
+            A cinematic survival game project showcasing dynamic lighting, terrain rendering, and immersive storytelling. Built using Unity and Blender assets.
+          </p>
+        </div>
+        <div class="item text-center">
+          <img src="./images/fullimage2.jpg" alt="GTA V" class="img-fluid" />
+          <h5 class="mt-3 fw-bold">GTA V</h5>
+          <p class="px-3">
+            Open-world simulation with vehicle physics, AI pathfinding, and modular city design. Highlights include real-time weather and traffic systems.
+          </p>
+        </div>
+        <div class="item text-center">
+          <img src="./images/fullimage3.jpg" alt="Mirror Edge" class="img-fluid" />
+          <h5 class="mt-3 fw-bold">Mirror Edge</h5>
+          <p class="px-3">
+            A parkour-style movement engine with smooth transitions, wall-running mechanics, and responsive controls. Designed for fast-paced gameplay.
+          </p>
+        </div>
+      </div>
+
+      <!-- Next Button -->
+      <button class="custom-next btn btn-outline-dark ms-3">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------new Cta form design 1 oct------------------------ -->
+      <!-- CTA Contact Form -->
+<section class="cta py-5 connectivity-matrix-section white-theme-override " id="contact" data-aos="fade-up">
+    <div class="container">
+        <div class="row g-5 align-items-center justify-content-center">
+            
+            <div class="col-lg-6 col-md-12">
+                <div class="cta-visual-block h-100 p-4 p-md-5 data-cube text-center">
+                    <h4 class="section-title cta-heading mb-3">Take control of your network right away</h4>
+
+                    <p class="section-subtitle mb-4">
+                        Fill out the form and our team will get back to you within 24 hours.
+                    </p>
+                    <img 
+                        src="./images/developer.jpg" 
+                        alt="Network Control" 
+                        class="img-fluid cta-image"
+                    />
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-12">
+                <div class="data-cube cta-form-wrapper p-4 p-md-5">
+                    <h5 class="form-title text-center mb-4">Start Your Free Network Assessment</h5>
+                    <form action="../contact.php" method="post">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" name="name" class="form-control" placeholder="Your Name" required />
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" name="email" class="form-control" placeholder="Your Email" required />
+                            </div>
+                            <div class="col-md-6">
+                                <input type="tel" name="phone" class="form-control" placeholder="Phone Number" required />
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" name="cname" class="form-control" placeholder="Company Name" />
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="3" name="message" placeholder="Your Message"></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary w-100 py-2 mt-3 cta-submit-btn">
+                                    Enquire Now
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <!-- Company Info -->
+          <div class="col-md-4 mb-4">
+            <img
+              src="https://www.compton.in/data-center-design/assets/img/logo.png"
+              alt="Compton Logo"
+              style="height: 50px"
+              class="mb-3"
+            />
+            <p>
+              B-35A, 2nd Floor, Main Road,<br />
+              Hans Raj Seth Marg,<br />
+              Block B, Kalkaji,<br />
+              New Delhi, 110019
+            </p>
+          </div>
+          <!-- Quick Enquiry -->
+          <div class="col-md-4 mb-4">
+            <h5>Quick Enquiry</h5>
+            <p>Get in touch with us today.</p>
+            <a href="#contact" class="btn btn-outline-light btn-sm mt-2"
+              >Enquire Now</a
+            >
+          </div>
+          <!-- Contact Info -->
+          <div class="col-md-4 mb-4">
+            <h5>Contact Now</h5>
+            <p><i class="fas fa-phone-alt me-2"></i> +91-9811021810</p>
+            <p>
+              <i class="fas fa-envelope me-2"></i>
+              <a href="mailto:query@compton.in">query@compton.in</a>
+            </p>
+            <p>
+              <i class="fas fa-globe me-2"></i>
+              <a href="https://compton.in" target="_blank">www.compton.in</a>
+            </p>
+          </div>
+        </div>
+        <div class="text-center border-top border-light pt-3 mt-3">
+          <p class="mb-0 text-light">
+            &copy; 2025 Compton. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky CTA Button -->
+
+    <a href="tel:+919811021810" class="sticky-cta" title="Call Us">
+      <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <a
+      href="https://wa.me/919811021810"
+      target="_blank"
+      class="sticky-cta phone-cta"
+      title="Chat on WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal -->
+    <div
+      class="modal fade"
+      id="demoModal"
+      tabindex="-1"
+      aria-labelledby="demoModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="demoModalLabel">Book an appointment</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form action="../contact.php" method="post">
+              <div class="mb-3">
+                <label for="demoName" class="form-label">Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="demoEmail" class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="demoPhone" class="form-label">Phone</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  name="phone"
+                  placeholder="Phone Number"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="demoCompany" class="form-label">Company</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  name="cname" 
+                  placeholder="Company Name"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="demoMessage" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  name="message"
+                  rows="3"
+                  placeholder="Your Message"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+      const swiper = new Swiper(".mySwiper", {
+        slidesPerView: 4,
+        spaceBetween: 20,
+        loop: true,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        breakpoints: {
+          320: { slidesPerView: 1, spaceBetween: 0 }, // phone
+          768: { slidesPerView: 3, spaceBetween: 20 }, // tablet
+          992: { slidesPerView: 4, spaceBetween: 20 }, // desktop
+        },
+      });
+    </script>
+      <!-- Modal Script After 5 seconds Page Load -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(function() {
+            var myModal = new bootstrap.Modal(document.getElementById('demoModal'));
+            myModal.show();
+            
+        }, 5000); 
+        
+    });
+</script>
+
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+
+    
+<!-- jQuery (required by Owl Carousel) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<script>
+  $(document).ready(function(){
+    $("#customer-slider").owlCarousel({
+      loop: true,
+      margin: 20,
+      autoplay: true,
+      autoplayTimeout: 2000,
+      autoplayHoverPause: true,
+      responsive: {
+        0: { items: 2 },
+        600: { items: 4 },
+        1000: { items: 6 }
+      }
+    });
+  });
+</script>
+
+<!-- our project -->
+<script>
+
+$(document).ready(function() {
+  var owl = $('#owl-demo').owlCarousel({
+    items: 1,              // Ek baar mein sirf 1 item dikhaye
+    loop: false,           // Duplicates avoid karne ke liye
+    margin: 10,
+    nav: false,            // Default navigation off
+    dots: true,            // Dots pagination enable
+    autoplay: false,
+    responsive: {
+      0: {
+        items: 1
+      },
+      600: {
+        items: 1
+      },
+      1000: {
+        items: 1
+      }
+    }
+  });
+
+  // Custom Navigation Buttons
+  $('.custom-next').click(function() {
+    owl.trigger('next.owl.carousel');
+  });
+  
+  $('.custom-prev').click(function() {
+    owl.trigger('prev.owl.carousel');
+  });
+});
+
+</script>
+
+  </body>
+</html>
